@@ -33,5 +33,4 @@ class students{
     void display(){
         System.out.println(rollno + " | " + name + " | Total: " + total() + " | Percentage: " + calculatepercentage());
     }
-
 }
