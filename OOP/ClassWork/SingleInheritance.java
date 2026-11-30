@@ -10,7 +10,7 @@ public class SingleInheritance {
         obj.displaynum6();
     }
 }
-class base{
+class base{ 
     int num1 = 10;
     int num2 = 20;
     //private int num5 = 40;//not assessible out of base class 

@@ -32,7 +32,7 @@ class derived extends base{
         super(10, 20);
         System.out.println("i am derived param");
     }
-    void display(){
+    void display(){ 
         super.display();//super use to call parent display if same name get to method/function
         System.out.println("I am Derived");
     }
