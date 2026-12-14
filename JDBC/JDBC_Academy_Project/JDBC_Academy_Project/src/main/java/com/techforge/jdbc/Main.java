@@ -37,7 +37,24 @@ case 6 -> {
   }
   sc.close();
  }
- private static String readText(String prompt){System.out.print(prompt);return sc.nextLine().trim();}
- private static int readInt(String prompt){while(true){try{return Integer.parseInt(readText(prompt));}catch(NumberFormatException e){System.out.println("Enter a valid integer.");}}}
- private static double readDouble(String prompt){while(true){try{double v=Double.parseDouble(readText(prompt));if(v>=0&&Double.isFinite(v))return v;}catch(NumberFormatException ignored){}System.out.println("Enter a valid non-negative number.");}}
+ private static String readText(String prompt){
+    System.out.print(prompt);
+    return sc.nextLine().trim();
+}
+ private static int readInt(String prompt){
+    while(true){
+        try{
+            return Integer.parseInt(readText(prompt));
+        }catch(NumberFormatException e){
+            System.out.println("Enter a valid integer.");
+        }
+    }
+}
+ private static double readDouble(String prompt){
+    while(true){
+        try{
+            double v=Double.parseDouble(readText(prompt));
+            if(v>=0&&Double.isFinite(v))return v;
+        }catch(NumberFormatException ignored){}
+        System.out.println("Enter a valid non-negative number.");}}
 }
