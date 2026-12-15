@@ -15,7 +15,6 @@ public class Academy {
             System.out.println(e.getMessage());
         }
 
-        // Creating and displaying two valid Trainers
         try {
             trainer t1 = new trainer("Vikram Singh", "vikram@academy.com", "9123456780", 501, "Core & Advanced Java");
             trainer t2 = new trainer("Neha Verma", "neha@academy.com", "9123456781", 502, "Machine Learning");
